@@ -1,0 +1,39 @@
+﻿
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Resources (Large files)
+Resource/
+ffmpeg/
+*.exe
+*.dll
+
+# Build artifacts
+core/build/
+*.o
+*.a
+*.so
